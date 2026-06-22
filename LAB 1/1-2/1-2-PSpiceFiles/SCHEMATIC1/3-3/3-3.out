@@ -1,0 +1,127 @@
+
+**** 10/31/25 15:26:26 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-3-3"  [ C:\EEC LAB\LAB 1\1-2\1-2-PSpiceFiles\SCHEMATIC1\3-3.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "3-3.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\cds_spb_home\cdssetup\OrCAD_PSpiceTIPSpice_Install\23.1.0\PSpice.ini file:
+.lib "nom_pspti.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.OPTIONS ADVCONV
+.OPTIONS FILEMODELSEARCH
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source 1-2
+V_V1         N00708 0 5Vdc
+V_V2         N00753 0 10Vdc
+R_R1         N00708 N00858  8600 TC=0,0 
+Q_Q1         N00719 N00858 0 QbreakN 
+R_R2         N00719 N00753  199.994 TC=0,0 
+
+**** RESUMING 3-3.cir ****
+.END
+
+**** 10/31/25 15:26:26 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-3-3"  [ C:\EEC LAB\LAB 1\1-2\1-2-PSpiceFiles\SCHEMATIC1\3-3.sim ] 
+
+
+ ****     BJT MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               QbreakN         
+               NPN             
+       LEVEL    1            
+          IS  100.000000E-18 
+          BF  100            
+          NF    1            
+          BR    1            
+          NR    1            
+         ISS    0            
+          RE    0            
+          RC    0            
+         CJE    0            
+         VJE     .75         
+         CJC    0            
+         VJC     .75         
+         MJC     .33         
+        XCJC    1            
+         CJS    0            
+         VJS     .75         
+          KF    0            
+          AF    1            
+          CN    2.42         
+           D     .87         
+
+
+**** 10/31/25 15:26:26 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-3-3"  [ C:\EEC LAB\LAB 1\1-2\1-2-PSpiceFiles\SCHEMATIC1\3-3.sim ] 
+
+
+ ****     SMALL SIGNAL BIAS SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(N00708)    5.0000 (N00719)     .4058 (N00753)   10.0000 (N00858)     .8743 
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V1        -4.797E-04
+    V_V2        -4.797E-02
+
+    TOTAL POWER DISSIPATION   4.82E-01  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 10/31/25 15:26:26 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-3-3"  [ C:\EEC LAB\LAB 1\1-2\1-2-PSpiceFiles\SCHEMATIC1\3-3.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =         .84
+

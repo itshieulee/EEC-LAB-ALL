@@ -1,0 +1,8 @@
+* source PROJECT1
+R_R1         N00387 0  1k TC=0,0 
+V_V1         N00276 0  
++PULSE 0 5 0 5ns 3ns 12.5ms 25ms
+V_V2         N00311 0 5Vdc
+V_V3         0 N00433 5Vdc
+M_M6         N00387 N00276 N00433 N00433 MbreakN           
+M_M7         N00311 N00276 N00387 N00311 MbreakP           

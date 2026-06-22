@@ -1,0 +1,162 @@
+
+**** 11/14/25 16:14:08 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-bai4b"  [ C:\EEC LAB\LAB 1\1-2\1-2-PSpiceFiles\SCHEMATIC1\bai4b.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "bai4b.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\cds_spb_home\cdssetup\OrCAD_PSpiceTIPSpice_Install\23.1.0\PSpice.ini file:
+.lib "nom_pspti.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.OPTIONS ADVCONV
+.OPTIONS FILEMODELSEARCH
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source 1-2
+V_V1         N00708 0 5Vdc
+V_V2         N00753 0 10Vdc
+R_R1         N00708 N00858  14333.33 TC=0,0 
+Q_Q1         N00719 N00858 0 QbreakN 
+R_R2         N00719 N00753  311.67 TC=0,0 
+V_V4         N01400 0 5Vdc
+V_V5         N01407 0 9Vdc
+R_R5         0 N01414  1k TC=0,0 
+D_D3         N01400 N01414 Dbreak 
+D_D4         N01407 N01414 Dbreak 
+R_R6         N02133 N02137  1k TC=0,0 
+R_R7         N02174 N02137  2k TC=0,0 
+R_R8         N02178 N02137  5k TC=0,0 
+E_U1         N02182 0 VALUE {LIMIT(V(N02137,N02186)*1E6,-15V,+15V)}
+R_R9         0 N02186  1k TC=0,0 
+R_R10         N02182 N02186  9k TC=0,0 
+V_V6         N02133 0 1Vdc
+V_V7         N02174 0 2Vdc
+V_V8         N02178 0 3Vdc
+E_U2         N02947 0 VALUE {LIMIT(V(0,N02844)*1E6,-50V,+50V)}
+R_R11         N03152 N02844  1k TC=0,0 
+R_R12         N03220 N02844  2k TC=0,0 
+R_R13         N02844 N02947  10k TC=0,0 
+V_V9         N03152 0 1Vdc
+V_V10         N03220 0 5Vdc
+
+**** RESUMING bai4b.cir ****
+.END
+
+**** 11/14/25 16:14:08 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-bai4b"  [ C:\EEC LAB\LAB 1\1-2\1-2-PSpiceFiles\SCHEMATIC1\bai4b.sim ] 
+
+
+ ****     BJT MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               QbreakN         
+               NPN             
+       LEVEL    1            
+          IS  100.000000E-18 
+          BF  100            
+          NF    1            
+          BR    1            
+          NR    1            
+         ISS    0            
+          RE    0            
+          RC    0            
+         CJE    0            
+         VJE     .75         
+         CJC    0            
+         VJC     .75         
+         MJC     .33         
+        XCJC    1            
+         CJS    0            
+         VJS     .75         
+          KF    0            
+          AF    1            
+          CN    2.42         
+           D     .87         
+
+
+**** 11/14/25 16:14:08 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-bai4b"  [ C:\EEC LAB\LAB 1\1-2\1-2-PSpiceFiles\SCHEMATIC1\bai4b.sim ] 
+
+
+ ****     SMALL SIGNAL BIAS SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(N00708)    5.0000 (N00719)    1.0004 (N00753)   10.0000 (N00858)     .8612     
+
+(N01400)    5.0000 (N01407)    9.0000 (N01414)    8.2894 (N02133)    1.0000     
+
+(N02137)    1.5294 (N02174)    2.0000 (N02178)    3.0000 (N02182)   15.0000     
+
+(N02186)    1.5000 (N02844) 35.00E-06 (N02947)  -34.9990 (N03152)    1.0000     
+
+(N03220)    5.0000 
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V1        -2.888E-04
+    V_V2        -2.888E-02
+    V_V4         3.297E-12
+    V_V5        -8.289E-03
+    V_V6         5.294E-04
+    V_V7        -2.353E-04
+    V_V8        -2.941E-04
+    V_V9        -1.000E-03
+    V_V10       -2.500E-03
+
+    TOTAL POWER DISSIPATION   3.79E-01  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 11/14/25 16:14:08 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-bai4b"  [ C:\EEC LAB\LAB 1\1-2\1-2-PSpiceFiles\SCHEMATIC1\bai4b.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =         .64
+

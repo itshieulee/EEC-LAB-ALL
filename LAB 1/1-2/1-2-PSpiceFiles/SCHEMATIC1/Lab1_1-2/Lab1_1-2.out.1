@@ -1,0 +1,89 @@
+
+**** 10/31/25 13:39:27 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Lab1_1-2"  [ C:\EEC LAB\LAB 1\1-2\1-2-PSpiceFiles\SCHEMATIC1\Lab1_1-2.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "Lab1_1-2.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\cds_spb_home\cdssetup\OrCAD_PSpiceTIPSpice_Install\23.1.0\PSpice.ini file:
+.lib "nom_pspti.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.OPTIONS ADVCONV
+.OPTIONS FILEMODELSEARCH
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source 1-2
+V_V1         N00396 0 12Vdc
+R_R2         N00396 N00403  4 TC=0,0 
+R_R1         0 N00422  6 TC=0,0 
+V_V2         N00422 N00410 4Vdc
+E_E1         N00403 N00410 0 N00422 2
+
+**** RESUMING Lab1_1-2.cir ****
+.END
+
+**** 10/31/25 13:39:27 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Lab1_1-2"  [ C:\EEC LAB\LAB 1\1-2\1-2-PSpiceFiles\SCHEMATIC1\Lab1_1-2.sim ] 
+
+
+ ****     SMALL SIGNAL BIAS SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(N00396)   12.0000 (N00403)   44.0000 (N00410)  -52.0000 (N00422)  -48.0000 
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V1         8.000E+00
+    V_V2         8.000E+00
+
+    TOTAL POWER DISSIPATION  -1.28E+02  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 10/31/25 13:39:27 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Lab1_1-2"  [ C:\EEC LAB\LAB 1\1-2\1-2-PSpiceFiles\SCHEMATIC1\Lab1_1-2.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =         .28
+

@@ -1,0 +1,113 @@
+(ExpressProject "1-2"
+  (ProjectVersion "19981106")
+  (SoftwareVersion "23.1-2024 S001-[11/21/25]")
+  (ProjectType "Analog or A/D Mixed Mode")
+  (Folder "Design Resources"
+    (Folder "Library")
+    (Allegro Netlist Directory "allegro")
+    (DOCKED "TRUE")
+    (DOCKING_POSITION "59420")
+    (NoModify)
+    (File ".\1-2.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (PSPICE_Regenerate_Netlist_Flag "FALSE"))
+  (Folder "Layout")
+  (Folder "Outputs"
+    (File ".\1-2-pspicefiles\schematic1\schematic1.net"
+      (Type "Report")))
+  (Folder "PSpice Resources"
+    (Folder "Simulation Profiles"
+      (File.PSpice.{09528990-3187-11D2-BC7B-00A0C90CBF91}
+         ".\1-2-pspicefiles\schematic1\lab5 ex4.sim"
+        (DisplayName "SCHEMATIC1-lab5 ex4")
+        (Type "PSpice Profile"))
+      (ActiveProfile ".\1-2-pspicefiles\schematic1\lab6_3-1.sim")
+      (File.PSpice.{09528990-3187-11D2-BC7B-00A0C90CBF91}
+         ".\1-2-pspicefiles\schematic1\lab6_3-1.sim"
+        (DisplayName "SCHEMATIC1-Lab6_3-1")
+        (Type "PSpice Profile")))
+    (Folder "Model Libraries"
+      (Sort User))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User)))
+  (DefaultLibraryBrowseDirectory "library\PSpice")
+  (Folder "Logs")
+  (MPSSessionName "pc")
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" "C:\EEC LAB\LAB 1\1-2\1-2.dsn")
+      (Path "Design Resources" "C:\EEC LAB\LAB 1\1-2\1-2.dsn" "SCHEMATIC1")
+      (Path "Design Resources" "C:\EEC LAB\LAB 1\1-2\1-2.dsn" "Design Cache")
+      (Path "Outputs")
+      (Select "Design Resources" "C:\EEC LAB\LAB 1\1-2\1-2.dsn" "SCHEMATIC1"
+         "PAGE4"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 0 200 0 772"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 5 24 5 1674 24 813")
+        (Scroll "-299 3")
+        (Zoom "107")
+        (Occurrence "/"))
+      (Path "C:\EEC LAB\LAB 1\1-2\1-2.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "PAGE1"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 5 1674 24 813")
+        (Scroll "1492 1330")
+        (Zoom "599")
+        (Occurrence "/"))
+      (Path "C:\EEC LAB\LAB 1\1-2\1-2.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "PAGE2"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 5 1674 24 813")
+        (Scroll "-319 -7")
+        (Zoom "103")
+        (Occurrence "/"))
+      (Path "C:\EEC LAB\LAB 1\1-2\1-2.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "PAGE4"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 5 24 5 1674 24 813")
+        (Scroll "27 252")
+        (Zoom "210")
+        (Occurrence "/"))
+      (Path "C:\EEC LAB\LAB 1\1-2\1-2.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "PAGE5")))
+  (PartMRUSelector
+    (0
+      (LibraryName "C:\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (MbreakN3D
+      (FullPartName "MbreakN3D.Normal")
+      (LibraryName
+         "C:\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\PSPICE\BREAKOUT.OLB")
+      (DeviceIndex "0"))
+    (R
+      (FullPartName "R.Normal")
+      (LibraryName
+         "C:\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\PSPICE\ANALOG.OLB")
+      (DeviceIndex "0"))
+    (OPAMP
+      (FullPartName "OPAMP.Normal")
+      (LibraryName
+         "C:\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\PSPICE\ANALOG.OLB")
+      (DeviceIndex "0"))))

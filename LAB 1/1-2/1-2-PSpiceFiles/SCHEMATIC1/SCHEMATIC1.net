@@ -1,0 +1,31 @@
+* source 1-2
+V_V1         N00708 0 5Vdc
+V_V2         N00753 0 10Vdc
+R_R1         N00708 N00858  14333.33 TC=0,0 
+Q_Q1         N00719 N00858 0 QbreakN 
+R_R2         N00719 N00753  311.67 TC=0,0 
+V_V4         N01400 0 5Vdc
+V_V5         N01407 0 9Vdc
+R_R5         0 N01414  1k TC=0,0 
+D_D3         N01400 N01414 Dbreak 
+D_D4         N01407 N01414 Dbreak 
+R_R6         N02133 N02137  1k TC=0,0 
+R_R7         N02174 N02137  2k TC=0,0 
+R_R8         N02178 N02137  5k TC=0,0 
+E_U1         N02182 0 VALUE {LIMIT(V(N02137,N02186)*1E6,-15V,+15V)}
+R_R9         0 N02186  1k TC=0,0 
+R_R10         N02182 N02186  9k TC=0,0 
+V_V6         N02133 0 1Vdc
+V_V7         N02174 0 2Vdc
+V_V8         N02178 0 3Vdc
+E_U2         N02947 0 VALUE {LIMIT(V(0,N02844)*1E6,-50V,+50V)}
+R_R11         N03152 N02844  1k TC=0,0 
+R_R12         N03220 N02844  2k TC=0,0 
+R_R13         N02844 N02947  10k TC=0,0 
+V_V9         N03152 0 1Vdc
+V_V10         N03220 0 5Vdc
+R_R14         0 N04164  680k TC=0,0 
+R_R15         0 N04178  1k TC=0,0 
+R_R16         N04267 N04171  2k TC=0,0 
+M_M1         N04171 N04164 N04178 N04178 MbreakND           
+V_V12         N04267 0 12Vdc

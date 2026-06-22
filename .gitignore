@@ -1,0 +1,12 @@
+# Bỏ qua thư mục lưu lịch sử và preview của Altium
+History/
+_Previews/
+Project Logs for PCB_Project1/
+
+# Bỏ qua file cấu hình workspace (không cần thiết)
+*.DsnWrk
+*.PrjPCBStructure
+
+# Bỏ qua file backup (nếu có)
+*.~
+*.bak
